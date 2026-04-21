@@ -1,0 +1,17 @@
+{
+  "request_id": "test_syntax_004",
+  "metadata": {
+    "paper_id": "p004",
+    "paper_title": "无监督聚类算法",
+    "chunk_id": "004"
+  },
+  "payload": {
+    "content": "1 def run_iteration(data):\n2 |     for i in range(MAX_ITER):\n3 |         total_dist += calculate_dist(data[i])\n4 |     return total_dist",
+    "context_before": "迭代主循环",
+    "context_after": ""
+  },
+  "config": {
+    "temperature": 0.1
+  }
+  
+}

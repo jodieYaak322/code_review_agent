@@ -1,0 +1,16 @@
+{
+  "request_id": "test_shape_001",
+  "metadata": {
+    "paper_id": "p001",
+    "paper_title": "Transformer改进研究",
+    "chunk_id": "001"
+  },
+  "payload": {
+    "content": "1 def forward(x):\n2 |     weights = torch.randn(256, 128)\n3 |     out = torch.matmul(x, weights)\n4 |     return out",
+    "context_before": "模型前向传播部分",
+    "context_after": "x shape: [batch, 10, 512]"
+  },
+  "config": {
+    "temperature": 0.1
+  }
+}

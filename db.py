@@ -2,11 +2,11 @@ import psycopg2
 
 # 数据库物理凭据（请在实际部署时替换为你真实的配置，或改用 .env 环境变量读取）
 DB_CONFIG = {
-    "host": "10.13.1.26",          # 例如: 127.0.0.1 或 192.168.1.100
-    "port": "5432",                  # PostgreSQL 默认端口
-    "dbname": "code_review",  # 数据库名称
-    "user": "guest",         # 数据库用户名
-    "password": "12345678"      # 数据库密码
+    "host": "127.0.0.1",          # 例如: 127.0.0.1 或 192.168.1.100
+    "port": "5433",                  # PostgreSQL 默认端口
+    "dbname": "agent_code",  # 数据库名称
+    "user": "postgres",         # 数据库用户名
+    "password": "postgres578"      # 数据库密码
 }
 
 def get_db_connection():
@@ -20,7 +20,7 @@ def get_paper_code_chunk(paper_id: str, section_name:str,chunk_id: str) -> str:
     conn = get_db_connection()
     try:
         with conn.cursor() as cur:
-            # 严格按照你定义的逻辑进行联合查询
+            # 进行联合查询
             cur.execute(
                 """
                 SELECT content 

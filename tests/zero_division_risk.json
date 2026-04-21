@@ -1,0 +1,16 @@
+{
+  "request_id": "test_shape_002",
+  "metadata": {
+    "paper_id": "p002",
+    "paper_title": "强化学习稳定性优化",
+    "chunk_id": "002"
+  },
+  "payload": {
+    "content": "1 def compute_loss(score, target):\n2 |     #计算权重归一化\n3 |     diff = score - target\n4 |     norm_diff = diff / diff.sum()\n5 |     return norm_diff.abs().mean()",
+    "context_before": "损失函数定义",
+    "context_after": ""
+  },
+  "config": {
+    "temperature": 0.1
+  }
+}

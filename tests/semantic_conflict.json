@@ -1,0 +1,16 @@
+{
+  "request_id": "test_shape_003",
+  "metadata": {
+    "paper_id": "p003",
+    "paper_title": "高效卷积网络",
+    "chunk_id": "003"
+  },
+  "payload": {
+    "content": "1 #使用 Adam 优化器进行参数更新\n2 | optimizer = torch.optim.SGD(model.parameters(), lr=0.01)\n3 | #将学习率设置为0.1\n4 | scheduler = StepLR(optimizer, step_size=10, gamma=0.5)",
+    "context_before": "训练配置部分",
+    "context_after": ""
+  },
+  "config": {
+    "temperature": 0.1
+  }
+}
